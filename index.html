@@ -1149,70 +1149,6 @@ html.static #ctl, html.static #fx { display: none !important; }
 
   /* allégé 2, 27 nov. */ #s-budget .comm { display: none !important; }
 
-/* 20-kpis.html */
-
-/* A golf scorecard: six holes = six KPIs, then the September gate.
-   v2 motion (MOTION.md): the card arrives, its six rows turn in one after the other like a leaderboard, the gate swings in on its hinge,
-   then the 60% test plays: the gauge fills, the marker drops on 60% and 34K is circled.
-   While we talk: the little flag flutters, the ring around 34K and the gate badge pulse in turn. */
-#s-kpis .top { position: absolute; left: 96px; right: 96px; top: 150px; }
-#s-kpis .top .title { margin-top: 18px; }
-#s-kpis .par { position: absolute; right: 96px; top: 213px; font: 600 22px/1 var(--sans); color: var(--ink-soft); display: flex; align-items: center; gap: 12px; }
-#s-kpis .par svg { width: 26px; height: 30px; overflow: visible; }
-
-#s-kpis .card { position: absolute; left: 96px; right: 96px; top: 272px; padding: 0; border-radius: 20px; overflow: hidden; background: var(--paper); border: 1.5px solid rgba(20, 36, 26, .3); }
-#s-kpis .r { display: grid; grid-template-columns: 104px 258px 1fr 500px 222px; align-items: center; height: 72px; border-top: 1.5px solid var(--line); }
-#s-kpis .r > * { height: 100%; display: flex; align-items: center; padding: 0 24px; border-left: 1.5px solid var(--line); white-space: nowrap; }
-#s-kpis .r > *:first-child { border-left: 0; justify-content: center; padding: 0; }
-#s-kpis .r.h { height: 48px; border-top: 0; background: var(--sage); font: 700 18px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--fairway); }
-#s-kpis .r.h > * { border-left-color: rgba(20, 36, 26, .12); }
-#s-kpis .r.h .tag { margin-left: 12px; letter-spacing: .14em; background: rgba(20, 36, 26, .1); }
-#s-kpis .hole { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid rgba(20, 36, 26, .34); display: flex; align-items: center; justify-content: center; font: 400 26px/1 var(--serif); font-variant-numeric: lining-nums; color: var(--forest); padding-bottom: 2px; }
-#s-kpis .k { font: 700 27px/1 var(--sans); }
-#s-kpis .w { font-size: 24px; color: var(--ink-soft); }
-#s-kpis .t { font-family: var(--serif); font-weight: 400; font-size: 38px; line-height: 1; letter-spacing: -.02em; font-variant-numeric: lining-nums; font-variation-settings: 'SOFT' 40; gap: 12px; color: var(--forest); }
-#s-kpis .t small { font: 500 22px/1 var(--sans); letter-spacing: 0; color: var(--ink-soft); position: relative; top: 3px; }
-#s-kpis .t .sep { font: 400 24px/1 var(--sans); font-style: normal; color: rgba(20, 36, 26, .5); }
-#s-kpis .t .g { position: relative; margin: 0 8px; }
-#s-kpis .t .ring { position: absolute; left: -9px; right: -9px; top: -7px; bottom: -9px; border: 3px solid var(--sun); border-radius: 999px; }
-#s-kpis .d { font: 600 23px/1 var(--sans); }
-
-/* the gate */
-#s-kpis .gate { position: absolute; left: 96px; right: 96px; bottom: 88px; height: 184px; border-radius: 24px; background: var(--forest); color: var(--ivory); display: grid; grid-template-columns: 430px 1fr; align-items: center; column-gap: 56px; padding: 0 48px 0 44px; }
-#s-kpis .gate .q { position: absolute; left: 44px; top: -19px; background: var(--sun); color: var(--ink); font: 700 16px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; padding: 11px 16px; border-radius: 999px; }
-#s-kpis .gate h3 { font-family: var(--serif); font-weight: 400; font-size: 44px; line-height: 1.08; letter-spacing: -.02em; font-variation-settings: 'SOFT' 50; }
-#s-kpis .gate h3 em { font-style: italic; color: var(--sun); font-variation-settings: 'SOFT' 100, 'WONK' 1; }
-#s-kpis .meter { position: relative; height: 136px; }
-#s-kpis .meter .lab { position: absolute; top: 4px; font: 600 22px/1 var(--sans); white-space: nowrap; }
-#s-kpis .meter .lab b { font-family: var(--serif); font-weight: 400; font-size: 32px; letter-spacing: -.02em; font-variant-numeric: lining-nums; margin-right: 6px; }
-#s-kpis .meter .lab.a { right: 40%; margin-right: 20px; color: var(--sun); }
-#s-kpis .meter .lab.b { right: 0; color: rgba(244, 239, 227, .86); top: 9px; }
-#s-kpis .meter .bar2 { position: absolute; left: 0; right: 0; top: 52px; height: 14px; border-radius: 7px; background: var(--sun); overflow: hidden; }
-#s-kpis .meter .bar2 i { position: absolute; left: 0; top: 0; bottom: 0; width: 60%; background: #3C5443; }
-#s-kpis .meter .pin { position: absolute; left: 60%; top: 0; width: 3px; height: 74px; margin-left: -1.5px; background: var(--ivory); border-radius: 2px; }
-#s-kpis .meter .out { position: absolute; top: 84px; text-wrap: balance; font-size: 23px; line-height: 1.26; color: rgba(244, 239, 227, .86); }
-#s-kpis .meter .out b { color: var(--ivory); }
-#s-kpis .meter .out.u { left: 0; width: 57%; }
-#s-kpis .meter .out.o { left: 60%; right: 0; padding-left: 20px; }
-#s-kpis .meter .out.o b { color: var(--sun); }
-
-/* ---- v2 motion (hidden states use :not(.on), so the resting state is always the v1 layout) ---- */
-/* the flag of "Six holes, one round" flutters */
-#s-kpis .par .fl { transform-box: fill-box; transform-origin: 0 50%; }
-#s-kpis.active .par .fl { animation: s20-flag 1.7s ease-in-out infinite alternate; }
-@keyframes s20-flag { from { transform: scaleX(1) skewY(0deg); } to { transform: scaleX(.78) skewY(-8deg); } }
-/* the gauge fills from zero to the plan with a rounded moving end; the marker drops on 60% from just above */
-#s-kpis .meter .bar2[data-at] { transition: clip-path 1s var(--ease-out) var(--d, 0s); }
-#s-kpis .meter .bar2[data-at]:not(.on) { opacity: 1; clip-path: inset(0 100% 0 0 round 7px); }
-#s-kpis .meter .bar2[data-at].on { clip-path: inset(0 0 0 0 round 7px); }
-#s-kpis .meter .pin[data-at]:not(.on) { transform: translateY(-44px); }
-#s-kpis .meter .out[data-at]:not(.on) { transform: translateY(14px); }
-@media (prefers-reduced-motion: reduce) { #s-kpis .par .fl { animation: none !important; } }
-/* re-entry guard: when the engine rewinds a slide already seen (data-step = -1), everything hides at once instead of fading out during the transition */
-#s-kpis[data-step="-1"] *, #s-kpis[data-step="-1"] *::before, #s-kpis[data-step="-1"] *::after { transition: none !important; }
-
-  /* allégé 2, 27 nov. */ #s-kpis .r > span:nth-child(3) { visibility: hidden !important; }
-
 /* 21-conclusion.html */
 
 /* Conclusion in two sentences, then three recommendations, one after the other. The flag at sunset holds the left third.
@@ -1863,6 +1799,70 @@ html.print #s-fivec .ghost { display: none; }   /* the PDF keeps no hidden text 
 
   /* allégé 27 nov. */ #s-fivec .c .s, #s-fivec .names .alt { display: none !important; }
 
+/* A14-kpis.html */
+
+/* A golf scorecard: six holes = six KPIs, then the September gate.
+   v2 motion (MOTION.md): the card arrives, its six rows turn in one after the other like a leaderboard, the gate swings in on its hinge,
+   then the 60% test plays: the gauge fills, the marker drops on 60% and 34K is circled.
+   While we talk: the little flag flutters, the ring around 34K and the gate badge pulse in turn. */
+#s-kpis .top { position: absolute; left: 96px; right: 96px; top: 150px; }
+#s-kpis .top .title { margin-top: 18px; }
+#s-kpis .par { position: absolute; right: 96px; top: 213px; font: 600 22px/1 var(--sans); color: var(--ink-soft); display: flex; align-items: center; gap: 12px; }
+#s-kpis .par svg { width: 26px; height: 30px; overflow: visible; }
+
+#s-kpis .card { position: absolute; left: 96px; right: 96px; top: 272px; padding: 0; border-radius: 20px; overflow: hidden; background: var(--paper); border: 1.5px solid rgba(20, 36, 26, .3); }
+#s-kpis .r { display: grid; grid-template-columns: 104px 258px 1fr 500px 222px; align-items: center; height: 72px; border-top: 1.5px solid var(--line); }
+#s-kpis .r > * { height: 100%; display: flex; align-items: center; padding: 0 24px; border-left: 1.5px solid var(--line); white-space: nowrap; }
+#s-kpis .r > *:first-child { border-left: 0; justify-content: center; padding: 0; }
+#s-kpis .r.h { height: 48px; border-top: 0; background: var(--sage); font: 700 18px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--fairway); }
+#s-kpis .r.h > * { border-left-color: rgba(20, 36, 26, .12); }
+#s-kpis .r.h .tag { margin-left: 12px; letter-spacing: .14em; background: rgba(20, 36, 26, .1); }
+#s-kpis .hole { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid rgba(20, 36, 26, .34); display: flex; align-items: center; justify-content: center; font: 400 26px/1 var(--serif); font-variant-numeric: lining-nums; color: var(--forest); padding-bottom: 2px; }
+#s-kpis .k { font: 700 27px/1 var(--sans); }
+#s-kpis .w { font-size: 24px; color: var(--ink-soft); }
+#s-kpis .t { font-family: var(--serif); font-weight: 400; font-size: 38px; line-height: 1; letter-spacing: -.02em; font-variant-numeric: lining-nums; font-variation-settings: 'SOFT' 40; gap: 12px; color: var(--forest); }
+#s-kpis .t small { font: 500 22px/1 var(--sans); letter-spacing: 0; color: var(--ink-soft); position: relative; top: 3px; }
+#s-kpis .t .sep { font: 400 24px/1 var(--sans); font-style: normal; color: rgba(20, 36, 26, .5); }
+#s-kpis .t .g { position: relative; margin: 0 8px; }
+#s-kpis .t .ring { position: absolute; left: -9px; right: -9px; top: -7px; bottom: -9px; border: 3px solid var(--sun); border-radius: 999px; }
+#s-kpis .d { font: 600 23px/1 var(--sans); }
+
+/* the gate */
+#s-kpis .gate { position: absolute; left: 96px; right: 96px; bottom: 88px; height: 184px; border-radius: 24px; background: var(--forest); color: var(--ivory); display: grid; grid-template-columns: 430px 1fr; align-items: center; column-gap: 56px; padding: 0 48px 0 44px; }
+#s-kpis .gate .q { position: absolute; left: 44px; top: -19px; background: var(--sun); color: var(--ink); font: 700 16px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; padding: 11px 16px; border-radius: 999px; }
+#s-kpis .gate h3 { font-family: var(--serif); font-weight: 400; font-size: 44px; line-height: 1.08; letter-spacing: -.02em; font-variation-settings: 'SOFT' 50; }
+#s-kpis .gate h3 em { font-style: italic; color: var(--sun); font-variation-settings: 'SOFT' 100, 'WONK' 1; }
+#s-kpis .meter { position: relative; height: 136px; }
+#s-kpis .meter .lab { position: absolute; top: 4px; font: 600 22px/1 var(--sans); white-space: nowrap; }
+#s-kpis .meter .lab b { font-family: var(--serif); font-weight: 400; font-size: 32px; letter-spacing: -.02em; font-variant-numeric: lining-nums; margin-right: 6px; }
+#s-kpis .meter .lab.a { right: 40%; margin-right: 20px; color: var(--sun); }
+#s-kpis .meter .lab.b { right: 0; color: rgba(244, 239, 227, .86); top: 9px; }
+#s-kpis .meter .bar2 { position: absolute; left: 0; right: 0; top: 52px; height: 14px; border-radius: 7px; background: var(--sun); overflow: hidden; }
+#s-kpis .meter .bar2 i { position: absolute; left: 0; top: 0; bottom: 0; width: 60%; background: #3C5443; }
+#s-kpis .meter .pin { position: absolute; left: 60%; top: 0; width: 3px; height: 74px; margin-left: -1.5px; background: var(--ivory); border-radius: 2px; }
+#s-kpis .meter .out { position: absolute; top: 84px; text-wrap: balance; font-size: 23px; line-height: 1.26; color: rgba(244, 239, 227, .86); }
+#s-kpis .meter .out b { color: var(--ivory); }
+#s-kpis .meter .out.u { left: 0; width: 57%; }
+#s-kpis .meter .out.o { left: 60%; right: 0; padding-left: 20px; }
+#s-kpis .meter .out.o b { color: var(--sun); }
+
+/* ---- v2 motion (hidden states use :not(.on), so the resting state is always the v1 layout) ---- */
+/* the flag of "Six holes, one round" flutters */
+#s-kpis .par .fl { transform-box: fill-box; transform-origin: 0 50%; }
+#s-kpis.active .par .fl { animation: s20-flag 1.7s ease-in-out infinite alternate; }
+@keyframes s20-flag { from { transform: scaleX(1) skewY(0deg); } to { transform: scaleX(.78) skewY(-8deg); } }
+/* the gauge fills from zero to the plan with a rounded moving end; the marker drops on 60% from just above */
+#s-kpis .meter .bar2[data-at] { transition: clip-path 1s var(--ease-out) var(--d, 0s); }
+#s-kpis .meter .bar2[data-at]:not(.on) { opacity: 1; clip-path: inset(0 100% 0 0 round 7px); }
+#s-kpis .meter .bar2[data-at].on { clip-path: inset(0 0 0 0 round 7px); }
+#s-kpis .meter .pin[data-at]:not(.on) { transform: translateY(-44px); }
+#s-kpis .meter .out[data-at]:not(.on) { transform: translateY(14px); }
+@media (prefers-reduced-motion: reduce) { #s-kpis .par .fl { animation: none !important; } }
+/* re-entry guard: when the engine rewinds a slide already seen (data-step = -1), everything hides at once instead of fading out during the transition */
+#s-kpis[data-step="-1"] *, #s-kpis[data-step="-1"] *::before, #s-kpis[data-step="-1"] *::after { transition: none !important; }
+
+  /* allégé 2, 27 nov. */ #s-kpis .r > span:nth-child(3) { visibility: hidden !important; }
+
 </style>
 </head>
 <body>
@@ -2459,43 +2459,6 @@ html.print #s-fivec .ghost { display: none; }   /* the PDF keeps no hidden text 
   </div>
   <p class="src">Gross profit per dozen: €8.00 through shops, €17.88 online. Cost and wholesale price are team assumptions. Market: about 1.14 million dozen a year in Spain (appendix A1). Net revenue: what Titleist invoices, ex-VAT (appendix A2). Communication = creators, paid media, events and PR, digital (€380,000); trade marketing in the shops is counted apart.</p>
   <aside class="notes">The budget: 500,000 euros. 30% to creators, 24% to paid media, 19% to trade marketing, the rest to events, digital and research. Is it justified? Each dozen leaves about ten and a half euros of gross profit, so the budget is paid back at 47,750 dozen. Our objective is 48,000: the plan pays for its own marketing in year one.</aside>
-</section>
-
-<!-- 20-kpis.html -->
-<section class="slide bg-ivory" id="s-kpis" data-section="5" data-theme="light" data-title="KPIs: the scorecard, and a gate in September" data-speaker="7" data-seconds="13" data-gap="560" data-seeds=".2">
-  <div class="top">
-    <p class="kicker rv" data-at="0">Implementation · KPIs and control</p>
-    <h2 class="title sm rv" data-at="0" style="--d:.08s">The scorecard, and a gate in <em>September.</em></h2>
-  </div>
-  <p class="par rv-fade" data-at="0" style="--d:.45s">
-    <svg class="amb-sway" viewBox="0 0 26 30" aria-hidden="true"><path d="M7 28V3" fill="none" stroke="#2F5A2C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path class="fl" d="M7 4l14 5-14 6" fill="none" stroke="#2F5A2C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 28h10" fill="none" stroke="#2F5A2C" stroke-width="2.4" stroke-linecap="round"/></svg>
-    Six holes, one round: 2027
-  </p>
-
-  <div class="card rv" data-at="0" style="--d:.2s">
-    <div class="r h"><span>Hole</span><span>KPI</span><span>What we measure</span><span>Target<i class="tag" style="font-style:normal">team targets</i></span><span>By</span></div>
-    <div class="r rv-flip" data-at="0" style="--d:.28s"><span><i class="hole" style="font-style:normal">1</i></span><span class="k">Distribution</span><span class="w">Pro shops listed</span><span class="t">120 <small>of 150</small></span><span class="d">28 Feb</span></div>
-    <div class="r rv-flip" data-at="0" style="--d:.34s"><span><i class="hole" style="font-style:normal">2</i></span><span class="k">Sell-out</span><span class="w">Dozens sold, cumulative</span><span class="t">5K<i class="sep">·</i>20K<i class="sep">·</i><span class="g">34K<i class="ring rv-pop amb-pulse" data-at="2" style="--d:.35s"></i></span><i class="sep">·</i>48K</span><span class="d">Each quarter end</span></div>
-    <div class="r rv-flip" data-at="0" style="--d:.4s"><span><i class="hole" style="font-style:normal">3</i></span><span class="k">Awareness</span><span class="w">Aided, among registered golfers</span><span class="t">15%<i class="sep">→</i>40%</span><span class="d">June → Dec</span></div>
-    <div class="r rv-flip" data-at="0" style="--d:.46s"><span><i class="hole" style="font-style:normal">4</i></span><span class="k">Online</span><span class="w">Dozens sold online · subscribers</span><span class="t">12,000<i class="sep">·</i>3,000 <small>members</small></span><span class="d">31 Dec</span></div>
-    <div class="r rv-flip" data-at="0" style="--d:.52s"><span><i class="hole" style="font-style:normal">5</i></span><span class="k">Creators</span><span class="w">Dozens sold with a creator code</span><span class="t">9,000<i class="sep">·</i><small style="font-size:26px;color:var(--forest);font-weight:700">ROI +7%</small></span><span class="d">31 Dec</span></div>
-    <div class="r rv-flip" data-at="0" style="--d:.58s"><span><i class="hole" style="font-style:normal">6</i></span><span class="k">Payback</span><span class="w">Gross profit against the budget</span><span class="t">≥ €500K</span><span class="d">31 Dec</span></div>
-  </div>
-
-  <div class="gate rv-tilt" data-at="1">
-    <span class="q amb-pulse" style="--amb-d:1.4s">The gate · 30 September</span>
-    <h3>Are we at<br><em>60% of the plan?</em></h3>
-    <div class="meter">
-      <p class="lab a rv-fade" data-at="2" style="--d:.3s"><b>20,400</b>dozen = 60%</p>
-      <p class="lab b">Plan: 34,000 dozen</p>
-      <div class="bar2" data-at="2"><i></i></div>
-      <i class="pin rv-drop" data-at="2" style="--d:.2s"></i>
-      <p class="out u rv" data-at="2" style="--d:.4s"><b>Under:</b> freeze the reserve, shift spend.</p>
-      <p class="out o rv" data-at="2" style="--d:.52s"><b>Above:</b> release the €10,000 reserve.</p>
-    </div>
-  </div>
-  <p class="src">All figures are the team’s targets for 2027. Plan at 30 Sept: 34,000 dozen cumulative (5,000 + 15,000 + 14,000). Creator return counted on online sales only.</p>
-  <aside class="notes">We track five KPIs: shops listed, dozens sold, awareness, online sales and the return on creators. In September, a gate: under 60% of plan, we move money to what works.</aside>
 </section>
 
 <!-- 21-conclusion.html -->
@@ -3145,6 +3108,43 @@ html.print #s-fivec .ghost { display: none; }   /* the PDF keeps no hidden text 
   </div>
   <p class="src">Acushnet 10-K FY2025 · RFEG, 2025 · Shot Scope via Golf Monthly, 2025 · Cetelem, 2024 · RFEG/EGA, 2026 · Decathlon, 2025 · EUR-Lex · shelf prices in Spain, Nov 2026: Golfriends.es, Decathlon.es · Albus Golf</p>
   <aside class="notes">Our five Cs. Company: Titleist, the number one ball, 72% of the balls on tour. Customers and collaborators are already there, at almost 500 courses. The context, you just saw. And competitors split in two: performance balls, or eco balls made for practice.</aside>
+</section>
+
+<!-- A14-kpis.html -->
+<section class="slide bg-ivory" id="s-kpis" data-section="A" data-theme="light" data-title="KPIs: the scorecard, and a gate in September" data-gap="560" data-seeds=".2">
+  <div class="top">
+    <p class="kicker rv" data-at="0">Implementation · KPIs and control</p>
+    <h2 class="title sm rv" data-at="0" style="--d:.08s">The scorecard, and a gate in <em>September.</em></h2>
+  </div>
+  <p class="par rv-fade" data-at="0" style="--d:.45s">
+    <svg class="amb-sway" viewBox="0 0 26 30" aria-hidden="true"><path d="M7 28V3" fill="none" stroke="#2F5A2C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path class="fl" d="M7 4l14 5-14 6" fill="none" stroke="#2F5A2C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 28h10" fill="none" stroke="#2F5A2C" stroke-width="2.4" stroke-linecap="round"/></svg>
+    Six holes, one round: 2027
+  </p>
+
+  <div class="card rv" data-at="0" style="--d:.2s">
+    <div class="r h"><span>Hole</span><span>KPI</span><span>What we measure</span><span>Target<i class="tag" style="font-style:normal">team targets</i></span><span>By</span></div>
+    <div class="r rv-flip" data-at="0" style="--d:.28s"><span><i class="hole" style="font-style:normal">1</i></span><span class="k">Distribution</span><span class="w">Pro shops listed</span><span class="t">120 <small>of 150</small></span><span class="d">28 Feb</span></div>
+    <div class="r rv-flip" data-at="0" style="--d:.34s"><span><i class="hole" style="font-style:normal">2</i></span><span class="k">Sell-out</span><span class="w">Dozens sold, cumulative</span><span class="t">5K<i class="sep">·</i>20K<i class="sep">·</i><span class="g">34K<i class="ring rv-pop amb-pulse" data-at="2" style="--d:.35s"></i></span><i class="sep">·</i>48K</span><span class="d">Each quarter end</span></div>
+    <div class="r rv-flip" data-at="0" style="--d:.4s"><span><i class="hole" style="font-style:normal">3</i></span><span class="k">Awareness</span><span class="w">Aided, among registered golfers</span><span class="t">15%<i class="sep">→</i>40%</span><span class="d">June → Dec</span></div>
+    <div class="r rv-flip" data-at="0" style="--d:.46s"><span><i class="hole" style="font-style:normal">4</i></span><span class="k">Online</span><span class="w">Dozens sold online · subscribers</span><span class="t">12,000<i class="sep">·</i>3,000 <small>members</small></span><span class="d">31 Dec</span></div>
+    <div class="r rv-flip" data-at="0" style="--d:.52s"><span><i class="hole" style="font-style:normal">5</i></span><span class="k">Creators</span><span class="w">Dozens sold with a creator code</span><span class="t">9,000<i class="sep">·</i><small style="font-size:26px;color:var(--forest);font-weight:700">ROI +7%</small></span><span class="d">31 Dec</span></div>
+    <div class="r rv-flip" data-at="0" style="--d:.58s"><span><i class="hole" style="font-style:normal">6</i></span><span class="k">Payback</span><span class="w">Gross profit against the budget</span><span class="t">≥ €500K</span><span class="d">31 Dec</span></div>
+  </div>
+
+  <div class="gate rv-tilt" data-at="1">
+    <span class="q amb-pulse" style="--amb-d:1.4s">The gate · 30 September</span>
+    <h3>Are we at<br><em>60% of the plan?</em></h3>
+    <div class="meter">
+      <p class="lab a rv-fade" data-at="2" style="--d:.3s"><b>20,400</b>dozen = 60%</p>
+      <p class="lab b">Plan: 34,000 dozen</p>
+      <div class="bar2" data-at="2"><i></i></div>
+      <i class="pin rv-drop" data-at="2" style="--d:.2s"></i>
+      <p class="out u rv" data-at="2" style="--d:.4s"><b>Under:</b> freeze the reserve, shift spend.</p>
+      <p class="out o rv" data-at="2" style="--d:.52s"><b>Above:</b> release the €10,000 reserve.</p>
+    </div>
+  </div>
+  <p class="src">All figures are the team’s targets for 2027. Plan at 30 Sept: 34,000 dozen cumulative (5,000 + 15,000 + 14,000). Creator return counted on online sales only.</p>
+  <aside class="notes">We track five KPIs: shops listed, dozens sold, awareness, online sales and the return on creators. In September, a gate: under 60% of plan, we move money to what works.</aside>
 </section>
 
 </div></div>
